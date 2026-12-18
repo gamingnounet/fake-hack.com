@@ -1,2 +1,2 @@
-# a hack will by copy-past all of your data in a new account with the name : thecodeis1234
-# please use the code just for a joak with your Friend,and not with important files.
+** A HACK WILL BY COPY-PAST ALL OF YOUR DATA IN A NEW ACCOUNT WITH THE NAME : THECODEIS1234
+PLEASE USE THE CODE JUST FOR A JOK WITH YOUR FRIEND,AND NOT WITH IMPORTANT FILES.**
